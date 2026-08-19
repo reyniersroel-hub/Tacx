@@ -2,7 +2,7 @@
 
 ## ActivatieTTS4 op 2° PC
 
-## Reservecopy van de Tacx app-installatie
+## Reservekopie van de Tacx app-installatie
 
 Dit document beschrijft hoe je een reservekopie (backup) maakt van de Tacx app-installatie, zodat je de software eenvoudig kunt herstellen of installeren op een tweede pc.
 
@@ -13,7 +13,7 @@ Dit document beschrijft hoe je een reservekopie (backup) maakt van de Tacx app-i
 - **Gebruikersgegevens**: exporteer of kopieer het Tacx-gebruikersaccount en de opgeslagen trainingsgegevens (standaard te vinden in `Documenten\Tacx\` op Windows).
 - **Instellingen**: kopieer de configuratiebestanden vanuit de Tacx-installatiemap (bijv. `C:\Program Files (x86)\Tacx\`).
 
-### Stappen voor de reservecopy
+### Stappen voor de reservekopie
 
 1. **Download** het nieuwste installatiebestand van de officiële Tacx/Garmin-website en bewaar het op een externe schijf of cloudopslag.
 2. **Noteer** de activatiecode op een veilige plek (bijv. wachtwoordmanager of afgedrukt document).
